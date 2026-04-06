@@ -1,0 +1,13 @@
+# Logs
+*.log
+nohup.out
+
+# Audio (Large binary files)
+*.mp3
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
